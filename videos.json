@@ -1,6 +1,14 @@
 {
   "videos": [
     {
+      "id": "hoB48Htn1.mp4",
+      "cdn": "https://cdn2.slicedrive.com/hoB48Htn1.mp4"
+    },
+    {
+      "id": "7ZAihZ751.mp4",
+      "cdn": "https://cdn2.slicedrive.com/7ZAihZ751.mp4#t=0.1"
+    },
+    {
       "id": "2vyhzEDLk.mp4",
       "cdn": "https://assets.dofiles.net/t1mwr0v2/354593591.mp4"
     },
